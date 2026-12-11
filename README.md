@@ -134,6 +134,12 @@ Run relay-1-discovery: Add rate limiting to the public API endpoints so abusive 
 
 ---
 
+## Real-World Example
+
+A bare "Café Grão" landing page was modernized in **71 minutes across 7 stateless sessions**, including a real independent validation catch of a `1.00:1` CTA icon contrast defect and a 6-minute surgical rework loop. See the complete case study: [Café Grão UI modernization](examples/cafe-grao-ui-modernization/README.md).
+
+---
+
 ## Security & Quality Guardrails
 
 * **Prohibited Files:** Agents are strictly forbidden from reading, printing, or editing secrets (`.env`, `.env.*`, `*.pem`, `*.key`, `credentials.*`, `*.tfstate`, `kubeconfig`, etc.). Required secret changes are logged under `Manual Actions` with placeholders only.
