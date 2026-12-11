@@ -3,6 +3,7 @@
 **A stateless, artifact-driven software development workflow for AI coding agents.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Validate Skills](https://github.com/Iagoccarvalho/dev-relay/actions/workflows/validate.yml/badge.svg)](https://github.com/Iagoccarvalho/dev-relay/actions/workflows/validate.yml)
 [![Stack Agnostic](https://img.shields.io/badge/Stack-Agnostic-brightgreen.svg)](#double-agnostic-by-design)
 [![Tool Agnostic](https://img.shields.io/badge/AI%20Tools-Agnostic-purple.svg)](#double-agnostic-by-design)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](#contributing)
