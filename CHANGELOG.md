@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Café Grão UI/UX modernization case study ([`examples/cafe-grao-ui-modernization/`](examples/cafe-grao-ui-modernization/)).
 - GitHub Actions workflow to validate all skills on pushes and pull requests to `main`, with manual dispatch support.
 
 ## [1.0.0] - 2026-12-10
