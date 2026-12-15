@@ -2,6 +2,8 @@
 
 **A stateless, artifact-driven software development workflow for AI coding agents.**
 
+**English** | [Português (BR)](README.pt-BR.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Validate Skills](https://github.com/Iagoccarvalho/dev-relay/actions/workflows/validate.yml/badge.svg)](https://github.com/Iagoccarvalho/dev-relay/actions/workflows/validate.yml)
 [![Stack Agnostic](https://img.shields.io/badge/Stack-Agnostic-brightgreen.svg)](#double-agnostic-by-design)
@@ -137,6 +139,8 @@ Run relay-1-discovery: Add rate limiting to the public API endpoints so abusive 
 ## Real-World Example
 
 A bare "Café Grão" landing page was modernized in **71 minutes across 7 stateless sessions**, including a real independent validation catch of a `1.00:1` CTA icon contrast defect and a 6-minute surgical rework loop. See the complete case study: [Café Grão UI modernization](examples/cafe-grao-ui-modernization/README.md).
+
+> `Run relay-1-discovery: Modernize the UX/UI of this landing page with a more professional visual design and interactive icons, while keeping the current page structure.`
 
 ---
 
