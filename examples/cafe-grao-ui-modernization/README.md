@@ -4,6 +4,12 @@ This case study documents a real end-to-end execution of `dev-relay` (`protocol:
 
 ---
 
+## Initial Prompt
+
+> `Run relay-1-discovery: Modernize the UX/UI of this landing page with a more professional visual design and interactive icons, while keeping the current page structure.`
+
+---
+
 ## Before &amp; After
 
 | Before (Unstyled Baseline) | After — Light Theme | After — Dark Theme |
